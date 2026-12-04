@@ -15,7 +15,7 @@ from sqlalchemy import create_engine
 Função do SQLAlchemy utilizada para criar uma conexão com o banco de dados.
 """
 ###############################################################################
-from sqlalchemy.engine import URL
+from sqlalchemy.engine import URL, Engine
 """
 URL: Permite construir URLs de conexão de maneira estruturada e segura.
 """
@@ -24,7 +24,6 @@ from config.config import (
     ORACLE_HOST,
     ORACLE_PORT,
     ORACLE_SERVICE,
-    ORACLE_SCHEMA,
     ORACLE_USER,
     ORACLE_PASSWORD,
     ORACLE_MODE,
