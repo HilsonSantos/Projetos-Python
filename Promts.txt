@@ -1,0 +1,8 @@
+Ajude a criar um aplicativo para o tipo de empresa "Salão de Beleza". O objetivo é de controlar os clientes, as finanças e estoque.
+
+
+
+- Cadastros necessários;
+- Todas as operações financeiras;
+- E as operações de estoque;
+- Todos os tipos de pagamentos: PIX, Cartões, dinheiro, etc.
